@@ -16,7 +16,9 @@ async function start() {
 
   if (process.env.USE_MEMORY_DB === 'true') {
     const { MongoMemoryServer } = require('mongodb-memory-server');
-    memoryServer = await MongoMemoryServer.create();
+    memoryServer = await MongoMemoryServer.create({
+      binary: { version: process.env.MONGOMS_VERSION || '7.0.14' },
+    });
     mongoUri = memoryServer.getUri();
     console.log('[DB] Running with in-memory MongoDB instance');
   }

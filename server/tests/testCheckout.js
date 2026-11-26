@@ -39,7 +39,9 @@ async function apiRequest(baseUrl, path, { method = 'GET', token, headers = {}, 
 }
 
 async function runTests() {
-  const mongod = await MongoMemoryServer.create();
+  const mongod = await MongoMemoryServer.create({
+    binary: { version: process.env.MONGOMS_VERSION || '7.0.14' },
+  });
   await mongoose.connect(mongod.getUri());
   const app = createApp();
   const server = http.createServer(app);
