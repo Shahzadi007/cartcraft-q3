@@ -1,13 +1,5 @@
 # CartCraft — Shopping Cart & Safe Checkout (Question 3)
 
-**Candidate:** Kishwar Shahzadi  
-**Roll Number:** HM-2025-1024-474 (`N = 474`)  
-**Email:** kishwarshahzadi05@gmail.com  
-**Repository:** https://github.com/Shahzadi007/cartcraft-q3  
-**Subject:** Hunarmand Punjab — MERN Stack Web Development Final Examination
-
----
-
 ## Personal Rules (`N = 474`)
 - **Flat Shipping Fee:** `50 + 474 = 524` (whole currency units)
 - **Free Shipping Threshold:** Order subtotal `>= 1000 + 474 = 1474` (shipping = `0`)
@@ -62,13 +54,6 @@ npm install
 npm run dev
 ```
 Open `http://localhost:5173` in your browser.
-
-### Demo Accounts (Auto-Seeded)
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| Customer | `kishwarshahzadi05@gmail.com` | `Customer123!` |
-| Admin | `admin@cartcraft.com` | `Admin123!` |
-| Customer 2 | `customer2@cartcraft.com` | `Customer123!` |
 
 ---
 
